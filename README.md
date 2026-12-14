@@ -30,9 +30,6 @@
   <a href="https://leetcode.com/u/Muhammad_Mubeen381/" target="_blank">
     <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" alt="LeetCode" height="30" width="40" />
   </a>
-  <a href="https://www.chess.com/member/m_mubeen265" target="_blank">
-    <img align="center" src="https://images.chesscomfiles.com/uploads/v1/user/avatars/800x800/placeholder.png" alt="Chess.com" height="30" width="40" />
-  </a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
